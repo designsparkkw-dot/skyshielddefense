@@ -95,9 +95,37 @@
 
   <url>
     <loc>https://www.skyshielddefense.com/blog</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://www.skyshielddefense.com/blog/counter-drone-systems-airports</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.skyshielddefense.com/blog/drone-detection-interception-guide</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.skyshielddefense.com/blog/protect-critical-infrastructure-drone-threats</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.skyshielddefense.com/blog/polyurea-coatings-defense-applications</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
   </url>
 
   <url>

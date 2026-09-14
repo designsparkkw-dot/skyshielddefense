@@ -273,6 +273,13 @@ cleanPages.forEach(page => {
   app.get(`/${page}.html`, (req, res) => res.redirect(301, `/${page}`));
 });
 
+/* ---------- Blog article pages (clean URLs under /blog/) ---------- */
+const blogPosts = ['counter-drone-systems-airports','drone-detection-interception-guide','protect-critical-infrastructure-drone-threats','polyurea-coatings-defense-applications'];
+blogPosts.forEach(post => {
+  app.get(`/blog/${post}`, (req, res) => res.sendFile(path.join(__dirname, `blog/${post}.html`)));
+  app.get(`/blog/${post}.html`, (req, res) => res.redirect(301, `/blog/${post}`));
+});
+
 /* ---------- Static site ---------- */
 app.use(express.static(path.join(__dirname), {
   maxAge: '1y',
