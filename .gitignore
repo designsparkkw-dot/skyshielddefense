@@ -1,0 +1,5 @@
+.claude/
+# Optional SMTP config, if you later switch api/_lib.php to authenticated SMTP.
+# Keep real credentials out of version control.
+config.php
+*.log
