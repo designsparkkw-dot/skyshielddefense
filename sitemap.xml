@@ -164,4 +164,18 @@
     <priority>0.7</priority>
   </url>
 
+
+  <url>
+    <loc>https://www.skyshielddefense.com/counter-drone-buyers-guide</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.skyshielddefense.com/blast-mitigation-coating-buyers-guide</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
 </urlset>
